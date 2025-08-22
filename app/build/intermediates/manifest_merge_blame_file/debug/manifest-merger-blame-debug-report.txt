@@ -1,0 +1,123 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.financialtracker.organizador"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" />
+11-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:5:5-93
+11-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:5:22-90
+12    <uses-permission android:name="android.permission.WAKE_LOCK" />
+12-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:6:5-68
+12-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:6:22-65
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:7:5-77
+13-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:8:5-77
+14-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:8:22-74
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.financialtracker.organizador.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.financialtracker.organizador.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:10:5-45:19
+23        android:allowBackup="true"
+23-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:11:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.9.0] C:\Users\taped\.gradle\caches\transforms-3\8a4c77cd5c5bdc247635e42cbefd46bc\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:12:9-65
+26        android:debuggable="true"
+27        android:extractNativeLibs="true"
+28        android:fullBackupContent="@xml/backup_rules"
+28-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:13:9-54
+29        android:label="@string/app_name"
+29-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:14:9-41
+30        android:supportsRtl="true"
+30-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:15:9-35
+31        android:theme="@style/Theme.OrganizadorFinanceiro" >
+31-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:16:9-59
+32        <activity
+32-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:19:9-26:20
+33            android:name="com.financialtracker.organizador.MainActivity"
+33-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:20:13-41
+34            android:exported="true" >
+34-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:21:13-36
+35            <intent-filter>
+35-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:22:13-25:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:23:17-69
+36-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:23:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:24:17-77
+38-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:24:27-74
+39            </intent-filter>
+40        </activity>
+41
+42        <service
+42-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:28:9-35:19
+43            android:name="com.financialtracker.organizador.service.NotificationListenerService"
+43-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:29:13-64
+44            android:exported="false"
+44-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:30:13-37
+45            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+45-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:31:13-87
+46            <intent-filter>
+46-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:32:13-34:29
+47                <action android:name="android.service.notification.NotificationListenerService" />
+47-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:33:17-99
+47-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:33:25-96
+48            </intent-filter>
+49        </service>
+50
+51        <activity
+51-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:37:9-39:40
+52            android:name="com.financialtracker.organizador.ui.settings.SettingsActivity"
+52-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:38:13-57
+53            android:exported="false" />
+53-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:39:13-37
+54        <activity
+54-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:41:9-43:40
+55            android:name="com.financialtracker.organizador.ui.transaction.TransactionDetailActivity"
+55-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:42:13-69
+56            android:exported="false" />
+56-->C:\Users\taped\financial-tracking-app\organizador_financeiro\android_puro\app\src\main\AndroidManifest.xml:43:13-37
+57
+58        <provider
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+60            android:authorities="com.financialtracker.organizador.androidx-startup"
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+61            android:exported="false" >
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+62            <meta-data
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+64                android:value="androidx.startup" />
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\taped\.gradle\caches\transforms-3\e69a62ca39e6198c632e72a391f0c2e8\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\taped\.gradle\caches\transforms-3\ec9f7bb043b44322456aa803ed066346\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\taped\.gradle\caches\transforms-3\ec9f7bb043b44322456aa803ed066346\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\taped\.gradle\caches\transforms-3\ec9f7bb043b44322456aa803ed066346\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+68        </provider>
+69    </application>
+70
+71</manifest>

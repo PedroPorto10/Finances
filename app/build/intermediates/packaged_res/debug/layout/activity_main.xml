@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💰 Organizador Financeiro"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#2E7D32"
+        android:layout_marginBottom="24dp" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Carregando status..."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:fontFamily="monospace" />
+
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/permission_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="🔔 Conceder Permissão de Notificação"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/notification_button"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="24dp"
+        android:text="🔧 Configurar Acesso às Notificações"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ℹ️ Como funciona:\n\n1. O app monitora notificações bancárias\n2. Extrai informações de transações automaticamente\n3. Organiza seus gastos por categoria\n4. Mostra resumo financeiro em tempo real\n\n🏦 Bancos suportados: C6 Bank, Nubank, Bradesco, Itaú, Santander, Caixa, Banco do Brasil"
+        android:textSize="14sp"
+        android:lineSpacingExtra="2dp"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
